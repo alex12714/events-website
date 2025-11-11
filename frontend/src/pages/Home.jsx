@@ -140,8 +140,8 @@ const Home = () => {
                   style={{ borderRadius: '0px' }}
                 >
                   <IconComponent size={48} className="mb-4" style={{ color: '#00FFD1' }} />
-                  <h3 className="text-2xl font-bold mb-3">{feature.title}</h3>
-                  <p className="text-white/85 text-lg">{feature.description}</p>
+                  <h3 className="text-2xl font-bold mb-3 text-white">{feature.title}</h3>
+                  <p className="text-white text-lg">{feature.description}</p>
                 </Card>
               );
             })}
