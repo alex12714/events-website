@@ -172,8 +172,8 @@ const Home = () => {
                   {item.step}
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold mb-2">{item.title}</h3>
-                  <p className="text-white/85 text-lg">{item.description}</p>
+                  <h3 className="text-2xl font-bold mb-2 text-white">{item.title}</h3>
+                  <p className="text-white text-lg">{item.description}</p>
                 </div>
               </Card>
             ))}
