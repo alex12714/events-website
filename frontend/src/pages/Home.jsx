@@ -97,11 +97,11 @@ const Home = () => {
         <div className="max-w-4xl mx-auto">
           <Card className="bg-white/10 border-white/25 p-8 md:p-12" style={{ borderRadius: '0px' }}>
             <div className="text-center mb-8">
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
                 {ticketCount}/{partyData.ticketsRequired} tickets sold - 
                 {isPartyConfirmed ? ' Party is LOCKED IN!' : ' Party is happening!'}
               </h2>
-              <p className="text-xl text-white/85">
+              <p className="text-xl text-white">
                 Once we hit 35 tickets, the party is LOCKED IN
               </p>
             </div>
